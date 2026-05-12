@@ -1,0 +1,71 @@
+.accordion .accordion-item {
+  border-bottom: 1px solid #ebefee;
+}
+
+.accordion .accordion-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.accordion .accordion-title {
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xl);
+  line-height: 40px;
+  color: var(--accent-hover-color);
+}
+
+.accordion .accordion-icon {
+  width: 20px;
+  height: 20px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.accordion .accordion-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid var(--text-color);
+  border-bottom: 2px solid var(--text-color);
+  transform: translate(-50%, -70%) rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+.accordion .accordion-item-active .accordion-icon::after {
+  transform: translate(-50%, -30%) rotate(-135deg);
+}
+
+.accordion .accordion-content {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.3s ease;
+  padding: 0;
+}
+
+.accordion .accordion-content[aria-hidden="false"] {
+  max-height: 2000px;
+  padding-bottom: 20px;
+}
+
+.accordion .accordion-content h3 {
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-l);
+  color: var(--accent-hover-color);
+  margin-top: 0;
+}
+
+.accordion .accordion-content p {
+  font-size: var(--body-font-size-s);
+  line-height: 24px;
+  color: var(--text-color);
+}

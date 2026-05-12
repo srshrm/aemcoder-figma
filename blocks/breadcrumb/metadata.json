@@ -1,0 +1,23 @@
+{
+  "name": "Breadcrumb",
+  "description": "Navigation breadcrumb trail showing page hierarchy. Displays linked items separated by arrow separators, with the current page highlighted in accent color.",
+  "variants": [],
+  "content-model": {
+    "rows": "variable",
+    "columns": 1,
+    "fields": [
+      {
+        "name": "item",
+        "type": "richtext",
+        "description": "Each row is a breadcrumb item - either a link or plain text for the current page"
+      }
+    ]
+  },
+  "styles": {
+    "font-family": "Lexia, serif",
+    "font-size": "14px",
+    "text-color": "#3c4242",
+    "active-color": "#d0006f",
+    "border-bottom": "0.5px solid #ebefee"
+  }
+}

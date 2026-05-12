@@ -1,1 +1,50 @@
 /* add global styles that can be loaded post LCP here */
+
+/* Introduction / section heading style */
+main .section h2 {
+  font-family: var(--heading-font-family);
+  color: var(--accent-color);
+}
+
+/* Dark section variant */
+main .section.dark {
+  background-color: var(--dark-color);
+  margin: 0;
+  padding: 80px 0;
+}
+
+main .section.dark h1,
+main .section.dark h2,
+main .section.dark h3,
+main .section.dark h4,
+main .section.dark p {
+  color: var(--background-color);
+}
+
+main .section.dark a:any-link {
+  color: var(--background-color);
+  text-decoration: underline;
+}
+
+main .section.dark a.button:any-link {
+  background-color: var(--accent-hover-color);
+  border-color: var(--accent-hover-color);
+  color: var(--background-color);
+  text-decoration: none;
+}
+
+main .section.dark a.button:hover {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
+
+/* Centered section variant */
+main .section.centered {
+  text-align: center;
+}
+
+main .section.centered > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

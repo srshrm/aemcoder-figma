@@ -1,0 +1,17 @@
+{
+  "name": "Fragment",
+  "description": "Loads and embeds a content fragment from a given path. Used for reusable content sections like headers, footers, and shared components.",
+  "variants": [],
+  "content-model": {
+    "rows": 1,
+    "columns": 1,
+    "fields": [
+      {
+        "name": "link",
+        "type": "link",
+        "description": "Path to the content fragment to load and embed"
+      }
+    ]
+  },
+  "styles": {}
+}

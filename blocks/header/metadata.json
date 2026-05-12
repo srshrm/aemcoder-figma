@@ -1,0 +1,20 @@
+{
+  "name": "Header",
+  "description": "Site navigation header with logo, main navigation links, and utility actions. Loaded as a fragment from /nav.",
+  "variants": [],
+  "content-model": {
+    "rows": "variable",
+    "columns": 1,
+    "fields": [
+      {
+        "name": "content",
+        "type": "richtext",
+        "description": "Navigation structure loaded from /nav fragment"
+      }
+    ]
+  },
+  "styles": {
+    "height": "75px",
+    "background": "#ffffff"
+  }
+}

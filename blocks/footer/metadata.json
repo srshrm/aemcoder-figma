@@ -1,0 +1,21 @@
+{
+  "name": "Footer",
+  "description": "Site footer with logo, company description, navigation links, and social media icons. Displays in a 3-column grid layout on desktop.",
+  "variants": [],
+  "content-model": {
+    "rows": "variable",
+    "columns": 1,
+    "fields": [
+      {
+        "name": "content",
+        "type": "richtext",
+        "description": "Footer structure loaded from /footer fragment"
+      }
+    ]
+  },
+  "styles": {
+    "background": "#f8f8f8",
+    "text-color": "#3c4242",
+    "font-body": "Inter, sans-serif"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Cards",
+  "description": "Grid of content cards with images, titles, descriptions, and call-to-action buttons. Displays in a responsive 3-column layout on desktop.",
+  "variants": [
+    {
+      "name": "two-col",
+      "description": "Wider cards displayed in a 2-column grid layout. Cards have a white background with a subtle border, larger image aspect ratio, and more padding.",
+      "styles": {
+        "background": "#ffffff",
+        "border": "1px solid #ebefee",
+        "gap": "20px",
+        "image-aspect-ratio": "582 / 225",
+        "padding": "24px 40px 40px"
+      }
+    }
+  ],
+  "content-model": {
+    "rows": "variable",
+    "columns": 2,
+    "fields": [
+      {
+        "name": "image",
+        "type": "image",
+        "description": "Card thumbnail image displayed at the top"
+      },
+      {
+        "name": "content",
+        "type": "richtext",
+        "description": "Card title (h3), description paragraph, and CTA button link"
+      }
+    ]
+  },
+  "styles": {
+    "background": "#f8f8f8",
+    "text-color": "#3c4242",
+    "border-radius": "8px",
+    "button-color": "#d0006f",
+    "text-align": "center",
+    "font-heading": "Lexia, serif",
+    "font-body": "Inter, sans-serif"
+  }
+}

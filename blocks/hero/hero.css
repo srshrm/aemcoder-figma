@@ -6,7 +6,10 @@
 .hero {
   position: relative;
   padding: 40px 24px;
-  min-height: 300px;
+  min-height: 248px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .hero h1 {
@@ -14,6 +17,30 @@
   margin-left: auto;
   margin-right: auto;
   color: var(--background-color);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xxl);
+  line-height: 60px;
+}
+
+.hero p {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--background-color);
+  font-size: var(--body-font-size-m);
+  line-height: 28px;
+}
+
+.hero a.button:any-link {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--background-color);
+  border-radius: 4px;
+}
+
+.hero a.button:hover {
+  background-color: var(--accent-hover-color);
+  border-color: var(--accent-hover-color);
 }
 
 .hero picture {
@@ -33,5 +60,15 @@
 @media (width >= 900px) {
   .hero {
     padding: 40px 32px;
+  }
+
+  .hero > div {
+    max-width: 577px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero > div:first-child {
+    margin-left: calc((100% - 1200px) / 2 + 32px);
   }
 }

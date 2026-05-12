@@ -1,0 +1,28 @@
+{
+  "name": "Columns",
+  "description": "Two-column layout with text content alongside an image. Supports alternating image/text positions. Stacks vertically on mobile.",
+  "variants": [],
+  "content-model": {
+    "rows": 1,
+    "columns": 2,
+    "fields": [
+      {
+        "name": "column-1",
+        "type": "richtext",
+        "description": "First column content - can be text (heading, paragraphs, button) or image"
+      },
+      {
+        "name": "column-2",
+        "type": "richtext",
+        "description": "Second column content - can be text (heading, paragraphs, button) or image"
+      }
+    ]
+  },
+  "styles": {
+    "gap": "60px",
+    "text-color": "#3c4242",
+    "button-color": "#d0006f",
+    "font-heading": "Lexia, serif",
+    "font-body": "Inter, sans-serif"
+  }
+}

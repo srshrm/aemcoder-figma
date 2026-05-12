@@ -1,0 +1,28 @@
+{
+  "name": "Hero",
+  "description": "Full-width hero banner with background image, heading, description text, and call-to-action button. Used as the primary page introduction.",
+  "variants": [],
+  "content-model": {
+    "rows": 1,
+    "columns": 2,
+    "fields": [
+      {
+        "name": "image",
+        "type": "image",
+        "description": "Background image displayed behind the text content"
+      },
+      {
+        "name": "content",
+        "type": "richtext",
+        "description": "Heading (h1), description paragraph, and CTA button link"
+      }
+    ]
+  },
+  "styles": {
+    "background": "#3c4242",
+    "text-color": "#ffffff",
+    "button-color": "#d0006f",
+    "font-heading": "Lexia, serif",
+    "font-body": "Inter, sans-serif"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Accordion",
+  "description": "Expandable content sections with clickable headers. Each item has a title with a chevron icon that reveals content when clicked.",
+  "variants": [],
+  "content-model": {
+    "rows": "variable",
+    "columns": 2,
+    "fields": [
+      {
+        "name": "title",
+        "type": "richtext",
+        "description": "Accordion item title displayed in the clickable header"
+      },
+      {
+        "name": "content",
+        "type": "richtext",
+        "description": "Accordion item body content revealed when expanded"
+      }
+    ]
+  },
+  "styles": {
+    "title-font": "Lexia, serif",
+    "title-size": "36px",
+    "title-color": "#830051",
+    "border-bottom": "1px solid #ebefee",
+    "icon": "chevron-down"
+  }
+}

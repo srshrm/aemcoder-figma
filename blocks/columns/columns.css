@@ -1,6 +1,7 @@
 .columns > div {
   display: flex;
   flex-direction: column;
+  gap: 24px;
 }
 
 .columns img {
@@ -17,13 +18,40 @@
 
 .columns > div > .columns-img-col img {
   display: block;
+  border-radius: 0;
+}
+
+.columns h3 {
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-l);
+  line-height: 34px;
+  color: var(--text-color);
+  margin-top: 0;
+}
+
+.columns p {
+  font-size: var(--body-font-size-s);
+  line-height: 24px;
+  color: var(--text-color);
+}
+
+.columns a.button:any-link {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--background-color);
+  border-radius: 4px;
+}
+
+.columns a.button:hover {
+  background-color: var(--accent-hover-color);
+  border-color: var(--accent-hover-color);
 }
 
 @media (width >= 900px) {
   .columns > div {
     align-items: center;
     flex-direction: unset;
-    gap: 24px;
+    gap: 60px;
   }
 
   .columns > div > div {

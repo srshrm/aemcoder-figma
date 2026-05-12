@@ -3,17 +3,51 @@
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
 }
 
 .cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
+  background-color: var(--light-color);
+  border-radius: 8px;
+  overflow: hidden;
 }
 
 .cards .cards-card-body {
-  margin: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.cards .cards-card-body h3 {
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-l);
+  line-height: 34px;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.cards .cards-card-body p {
+  font-size: var(--body-font-size-s);
+  line-height: 24px;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.cards .cards-card-body a.button:any-link {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+  color: var(--background-color);
+  border-radius: 4px;
+  margin-top: 16px;
+}
+
+.cards .cards-card-body a.button:hover {
+  background-color: var(--accent-hover-color);
+  border-color: var(--accent-hover-color);
 }
 
 .cards .cards-card-image {
@@ -22,6 +56,36 @@
 
 .cards > ul > li img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 388 / 157;
   object-fit: cover;
+}
+
+@media (width >= 900px) {
+  .cards > ul {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* 2-column variant */
+.cards.two-col > ul {
+  gap: 20px;
+}
+
+.cards.two-col > ul > li {
+  background-color: var(--background-color);
+  border: 1px solid #ebefee;
+}
+
+.cards.two-col > ul > li img {
+  aspect-ratio: 582 / 225;
+}
+
+.cards.two-col .cards-card-body {
+  padding: 24px 40px 40px;
+}
+
+@media (width >= 900px) {
+  .cards.two-col > ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
