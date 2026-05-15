@@ -1,0 +1,12 @@
+{
+  "status": "deferred",
+  "decision": "User deferred Figma block extraction. Migration will run using generic blocks produced by excat-site-migration. Block matching to be revisited after the first batch produces representative content.",
+  "matched": [],
+  "variantMatched": [],
+  "unmatched": [],
+  "notes": [
+    "When deferred, the migration-batches step does not constrain block selection - any block discovered in source content is allowed.",
+    "After the first representative migration batch, this file should be repopulated with discovered blocks. Then a Figma extraction or new EDS block development can fill gaps.",
+    "Re-run Step 4 (Block Collection Readiness) once a Figma file is supplied or design decisions are made."
+  ]
+}

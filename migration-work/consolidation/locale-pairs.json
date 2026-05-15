@@ -1,0 +1,9 @@
+[
+  {
+    "primary": "https://www.forxiga.com.hk/tc/index.html",
+    "alternate": "https://www.forxiga.com.hk/sc/index.html",
+    "alternateLocale": "zh-CN",
+    "status": "not-migrated",
+    "notes": "Forxiga brand site ships a Simplified Chinese mirror. The portal is zh-HK only (Traditional). The SC version is out of scope; redirect at portal cutover if traffic warrants it."
+  }
+]

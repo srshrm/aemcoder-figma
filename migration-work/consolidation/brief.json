@@ -1,0 +1,68 @@
+{
+  "name": "AstraZeneca Hong Kong Patient Portal Consolidation",
+  "market": "Hong Kong (HK)",
+  "locales": ["zh-HK"],
+  "targetExperience": {
+    "name": "AZ Health Club Unified Patient Portal",
+    "description": "Consolidate AstraZeneca Hong Kong's umbrella patient education hub (azhealthclub) plus four product brand sites (Forxiga, Symbicort, Imfinzi, Crestor) and the pharmacy/discount assistance microsite into a single unified patient portal on AEM Edge Delivery Services. Hybrid IA: disease hubs as top-level navigation (e.g., /diabetes, /respiratory, /oncology, /cardiovascular, /chronic-kidney), brand pages nested under /treatments/{brand}, patient services (pharmacy partnership, medication assistance) as a horizontal section under /support.",
+    "targetRootPath": "/",
+    "designSystem": "Figma (file to be provided by user before Step 4 Block Collection Readiness)",
+    "blockCollection": "To be derived via excat-figma-migration from the user-provided Figma file"
+  },
+  "targetBriefStatus": "confirmed",
+  "sourceSites": [
+    {
+      "name": "AZ Health Club (umbrella patient hub)",
+      "rootUrl": "https://azhealthclub.com.hk/",
+      "role": "Umbrella patient education hub - 康心摯友. Disease awareness across cardiovascular, diabetes, chronic kidney disease, respiratory, gastrointestinal, hyperkalemia. Also surfaces medication assistance programs.",
+      "seedUrls": ["https://azhealthclub.com.hk/"],
+      "notes": "Traditional Chinese. Likely the IA backbone for the consolidated portal."
+    },
+    {
+      "name": "Forxiga HK",
+      "rootUrl": "https://www.forxiga.com.hk/",
+      "role": "Brand patient content - Forxiga (dapagliflozin) for type 2 diabetes, heart failure, chronic kidney disease.",
+      "seedUrls": ["https://www.forxiga.com.hk/"],
+      "notes": "Public access returned 403 to WebFetch - will need direct scrape via import tool. Traditional Chinese assumed."
+    },
+    {
+      "name": "Symbicort HK",
+      "rootUrl": "https://www.symbicort.com.hk/",
+      "role": "Brand patient content - Symbicort (budesonide/formoterol) for asthma and COPD.",
+      "seedUrls": ["https://www.symbicort.com.hk/"],
+      "notes": "Public access returned 403 to WebFetch - will need direct scrape via import tool. Traditional Chinese assumed."
+    },
+    {
+      "name": "Imfinzi HK",
+      "rootUrl": "https://www.imfinzi.com.hk/",
+      "role": "Brand patient content - Imfinzi (durvalumab) immuno-oncology. Decision: create placeholder only.",
+      "seedUrls": ["https://www.imfinzi.com.hk/"],
+      "notes": "Site is parked - redirects to parkedpage.astrazeneca.com. Per user decision: create a minimal placeholder page at /treatments/imfinzi with a 301 redirect from the old domain. No content scraping required."
+    },
+    {
+      "name": "Crestor HK",
+      "rootUrl": "https://www.crestor.com.hk/",
+      "role": "Brand patient content - Crestor (rosuvastatin) for cholesterol / lipid management.",
+      "seedUrls": ["https://www.crestor.com.hk/"],
+      "notes": "Public access returned 403 to WebFetch - will need direct scrape via import tool. Traditional Chinese assumed."
+    },
+    {
+      "name": "AZ Health Club Discount Info (pharmacy & assistance)",
+      "rootUrl": "https://azhealthclub-discount-info.com.hk/",
+      "role": "Patient services - pharmacy partnership program for discounted purchases plus non-profit organization medication assistance.",
+      "seedUrls": ["https://azhealthclub-discount-info.com.hk/"],
+      "notes": "Origin URL redirects (301) to https://azhealthclub-info.com.hk/. Use the redirect target as the actual source for discovery."
+    }
+  ],
+  "constraints": [
+    "All source content is regulated pharmaceutical patient communication - any merge/rewrite of clinical claims must be flagged for medical/legal review and NOT silently rewritten by automation.",
+    "Traditional Chinese (zh-HK) is the primary locale. Any English-locale variants must be detected and held out of scope unless the user confirms otherwise.",
+    "Imfinzi site is already parked - cannot be scraped live."
+  ],
+  "successCriteria": [
+    "Single unified portal with disease/condition IA at the top level, brand product pages under treatments, and patient services (pharmacy + assistance) as a horizontal capability.",
+    "All migrated source pages have either a target path or an explicit non-migrate action (merge/redirect/archive/exclude) recorded in source-target-map.json.",
+    "External link parity preserved: anything that linked between the source brand sites and the umbrella hub continues to work via internal portal links or 301 redirects.",
+    "Visual fidelity validated for representative pages from each source role (umbrella, brand, services)."
+  ]
+}
