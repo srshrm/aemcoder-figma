@@ -1,0 +1,17 @@
+{
+  "variantName": "accordion-az",
+  "baseBlock": "accordion",
+  "version": "1.0.0",
+  "created": "2026-06-16T00:00:00.000Z",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "collapsible-content",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "label-body-rows",
+    "buttonCount": 0,
+    "imageCount": 0
+  }
+}

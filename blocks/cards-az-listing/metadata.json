@@ -1,0 +1,19 @@
+{
+  "name": "Cards AZ Listing",
+  "variantName": "cards-az-listing",
+  "baseBlock": "cards",
+  "description": "Horizontal listing card with image on the left and text content on the right. Stacks vertically on mobile.",
+  "group": "cards",
+  "status": "active",
+  "characteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "image-text-listing",
+    "imagePattern": "large"
+  },
+  "usage": {
+    "pagesUsing": ["/index", "/content/forxiga/index"],
+    "reuseCount": 2,
+    "lastUsed": "2026-06-05T06:34:00.000Z"
+  }
+}

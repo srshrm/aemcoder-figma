@@ -1,0 +1,24 @@
+{
+  "variantName": "table-az",
+  "blockType": "table",
+  "source": "figma",
+  "figmaNodeId": "12607:7143",
+  "figmaFileKey": "GcRd4HGw2IXFBB02O7McBy",
+  "characteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "data-display",
+    "imagePattern": "noimg",
+    "contentPattern": {
+      "structure": "header-rows-columns-zebra",
+      "buttonCount": 0,
+      "imageCount": 0
+    }
+  },
+  "variants": ["simple-header", "grouped-header"],
+  "usage": {
+    "pagesUsing": ["table-demo", "/index", "/cardiovascualr/high-cholesterol/index"],
+    "reuseCount": 3,
+    "lastUsed": "2026-06-01T10:23:00.000Z"
+  }
+}
